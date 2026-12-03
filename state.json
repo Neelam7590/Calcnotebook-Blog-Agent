@@ -415,6 +415,14 @@
       "title": "Credit Card EMI Calculator: Convert Purchases to Easy Payments",
       "mode": "publish",
       "url": "https://calcnotebook.blogspot.com/2026/11/credit-card-emi-calculator-convert.html"
+    },
+    {
+      "date": "2026-12-03",
+      "calculator": "Percentage Calculator",
+      "topic": "How to calculate your effective tax rate: what percentage of your income goes to taxes in India",
+      "title": "Effective Tax Rate Calculation India: % of Income to Tax",
+      "mode": "publish",
+      "url": "https://calcnotebook.blogspot.com/2026/12/effective-tax-rate-calculation-india-of.html"
     }
   ],
   "used_image_ids": [
@@ -468,6 +476,7 @@
     2974645,
     3499408,
     3701773,
-    942365
+    942365,
+    1238598
   ]
 }
