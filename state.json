@@ -543,6 +543,14 @@
       "title": "Medical Loan EMI Calculator: Estimate Your Monthly Payments",
       "mode": "publish",
       "url": "https://calcnotebook.blogspot.com/2026/12/medical-loan-emi-calculator-estimate.html"
+    },
+    {
+      "date": "2026-12-22",
+      "calculator": "GST Calculator",
+      "topic": "How to Calculate GST on Medical and Healthcare Services in India: A Practical Guide for Clinics and Hospitals",
+      "title": "GST on Medical Services India: Simple Guide for Clinics",
+      "mode": "publish",
+      "url": "https://calcnotebook.blogspot.com/2026/12/gst-on-medical-services-india-simple.html"
     }
   ],
   "used_image_ids": [
@@ -612,6 +620,7 @@
     6836836,
     6027028,
     428301,
-    4164541
+    4164541,
+    615384
   ]
 }
